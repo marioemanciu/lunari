@@ -4,6 +4,10 @@ A full front-end e-commerce concept for **Lunari**, a premium jewellery
 brand, built to demonstrate a complete online storefront experience —
 from product browsing through to checkout.
 
+## Live Site
+
+https://marioemanciu.github.io/lunari/
+
 ## Features
 
 - **Product Catalog** — browsable jewellery collection with pricing and images
